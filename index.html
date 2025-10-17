@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnackUp | Nutrición y Energía desde Celaya</title>
+    <!-- Incluyendo Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuración de fuente Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Colores temáticos inspirados en la naturaleza y energía */
+        .color-primary { background-color: #3b82f6; } /* Azul Brillante */
+        .color-accent { background-color: #f59e0b; } /* Amarillo Cálido */
+        .text-primary { color: #16a34a; } /* Verde Fuerte */
+        .border-primary { border-color: #16a34a; }
+
+        .card-shadow { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+
+        /* Estilo para los iconos SVG (Lucide) */
+        .icon-lg { width: 32px; height: 32px; }
+    </style>
+</head>
+<body class="bg-gray-50 antialiased text-gray-800">
+
+    <!-- Navbar/Header -->
+    <header class="sticky top-0 z-40 bg-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#inicio" class="text-3xl font-extrabold text-primary flex items-center">
+                <!-- Icono de Hoja simple -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 21 2 21 2c0 2.2-2.3 2.1-3.6 3.5m-2.4 2.4l-7.2 7.2"></path></svg>
+                SnackUp
+            </a>
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="#productos" class="text-gray-600 hover:text-primary transition duration-300">Productos</a>
+                <a href="#mision" class="text-gray-600 hover:text-primary transition duration-300">Nuestra Misión</a>
+                <a href="#contacto" class="text-gray-600 hover:text-primary transition duration-300">Contacto</a>
+            </nav>
+            <a href="#contacto" class="md:hidden bg-primary text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-green-700 transition duration-300 shadow-md">
+                Pedir Ahora
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section id="inicio" class="relative bg-white pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+                
+                <!-- Contenido Principal -->
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight mb-4">
+                        Nutrición Inteligente.
+                        <span class="block text-primary">Vida al Máximo.</span>
+                    </h1>
+                    <p class="text-xl text-gray-500 mb-8">
+                        SnackUp te trae los mejores mixes de frutos secos y semillas, diseñados específicamente para tus necesidades diarias.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#productos" class="bg-primary text-white text-lg font-semibold px-8 py-3 rounded-xl hover:bg-green-700 transition duration-300 shadow-lg transform hover:scale-105">
+                            Explora los Mixes
+                        </a>
+                        <a href="#contacto" class="bg-white border border-primary text-primary text-lg font-semibold px-8 py-3 rounded-xl hover:bg-gray-100 transition duration-300 shadow-lg transform hover:scale-105">
+                            ¿Dónde Comprar en Celaya?
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Imagen Mockup/Gráfico (Placeholder) -->
+                <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+                    <div class="relative w-full max-w-md h-80 sm:h-96 rounded-3xl bg-color-accent/50 p-6 flex items-center justify-center card-shadow border-8 border-white">
+                        <span class="text-3xl sm:text-4xl text-gray-700 font-bold text-center">
+                            [Imagen de Mezclas de Snacks Saludables]
+                        </span>
+                        <div class="absolute -top-4 -right-4 p-4 color-accent rounded-full text-white font-bold text-xl shadow-xl">
+                            ¡Natural!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Productos/Mixes -->
+        <section id="productos" class="py-20 md:py-28 bg-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Nuestros Mixes Funcionales</h2>
+                    <p class="text-xl text-gray-500 max-w-3xl mx-auto">
+                        Cada mezcla ha sido curada con ingredientes de alta calidad para un objetivo específico. ¡Elige el tuyo!
+                    </p>
+                </div>
+
+                <!-- Grid de Mixes -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:gap-10">
+
+                    <!-- Mix 1: Energía -->
+                    <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-yellow-500 hover:scale-[1.02] transition duration-300">
+                        <div class="flex items-center mb-4">
+                            <!-- Icono de Rayo -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-3"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <h3 class="text-2xl font-bold text-gray-900">Mix Energía</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Una potente combinación de nueces, dátiles y cacao. Diseñado para un impulso instantáneo y sostenido sin bajones. ¡Ideal para empezar el día o el mediodía!
+                        </p>
+                        <p class="text-primary font-semibold">
+                            Ingredientes clave: Almendras, Nuez de la India, Semillas de Girasol.
+                        </p>
+                    </div>
+
+                    <!-- Mix 2: Relajación -->
+                    <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-indigo-500 hover:scale-[1.02] transition duration-300">
+                        <div class="flex items-center mb-4">
+                            <!-- Icono de Luna -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-3"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                            <h3 class="text-2xl font-bold text-gray-900">Mix Relajación</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Con nueces, semillas de chía y un toque de manzanilla. Ayuda a calmar el sistema nervioso y preparar el cuerpo para el descanso.
+                        </p>
+                        <p class="text-primary font-semibold">
+                            Ingredientes clave: Nuez de Castilla, Almendras, Semillas de Calabaza.
+                        </p>
+                    </div>
+
+                    <!-- Mix 3: Deportivo -->
+                    <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-red-600 hover:scale-[1.02] transition duration-300">
+                        <div class="flex items-center mb-4">
+                            <!-- Icono de Brazo/Músculo -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-3"><path d="M19.3 11.4c1.8-.8 3.3-.3 3.7.8.2.5.1 1.2-.3 1.9L21 15l-3 6.4c-2.4-.2-5.7-1.4-7.9-2.2-3.8-1.5-6.8-4.7-8.3-8.8a10 10 0 0 1 1.3-8.8c.8-1.4 1.4-2 2-2.5 1.5-1 3-.7 3.5-.1 1.2 1.4 2 3 2.7 5.2.3.9.7 1.8 1.4 2.5 1.3 1.4 3 1.9 4.1 1.9.9 0 1.9-.3 2.6-1Z"></path></svg>
+                            <h3 class="text-2xl font-bold text-gray-900">Mix Deportivo</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Rico en proteínas y carbohidratos complejos. La mezcla perfecta para la recuperación muscular post-entrenamiento o energía sostenida pre-ejercicio.
+                        </p>
+                        <p class="text-primary font-semibold">
+                            Ingredientes clave: Cacahuates, Garbanzos Tostados, Pasas (Fuente de carbohidratos).
+                        </p>
+                    </div>
+                    
+                    <!-- Mix 4: Antioxidante -->
+                    <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-pink-500 hover:scale-[1.02] transition duration-300">
+                        <div class="flex items-center mb-4">
+                            <!-- Icono de Corazón -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-3"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+                            <h3 class="text-2xl font-bold text-gray-900">Mix Antioxidante</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Lleno de bayas oscuras, arándanos y semillas ricas en omega-3. Protege tus células y promueve la salud cardiovascular.
+                        </p>
+                        <p class="text-primary font-semibold">
+                            Ingredientes clave: Arándanos Deshidratados, Bayas de Goji, Semillas de Lino.
+                        </p>
+                    </div>
+
+                    <!-- Mix 5: Estudiantil -->
+                    <div class="bg-white p-8 rounded-2xl card-shadow border-t-4 border-blue-500 hover:scale-[1.02] transition duration-300">
+                        <div class="flex items-center mb-4">
+                            <!-- Icono de Bombilla (Idea/Concentración) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-lg mr-3"><path d="M15 14c.2-.9.7-1.7 1.4-2.4.7-.7 1.6-1.1 2.5-1.4.9-.3 1.9-.4 2.8-.2.8.2 1.6.5 2.3 1M6 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"></path><path d="M10 14h4v6a2 2 0 0 1-2 2v0a2 2 0 0 1-2-2v-6Z"></path><path d="M7 14h10"></path></svg>
+                            <h3 class="text-2xl font-bold text-gray-900">Mix Estudiantil</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Optimizado con ingredientes que mejoran la concentración, la memoria y la función cognitiva. ¡Tu aliado perfecto para horas de estudio!
+                        </p>
+                        <p class="text-primary font-semibold">
+                            Ingredientes clave: Nuez de la India, Semillas de Calabaza, Cacao, Pasa de Uva.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Misión y Origen (Celaya) -->
+        <section id="mision" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    
+                    <!-- Imagen/Mapa (Placeholder) -->
+                    <div class="md:w-1/2 flex justify-center">
+                        <div class="relative w-full max-w-sm h-72 rounded-full bg-primary/20 p-6 flex items-center justify-center border-8 border-primary/40">
+                            <span class="text-xl sm:text-2xl text-gray-700 font-bold text-center">
+                                [Mapa o Edificio representativo de Celaya]
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Contenido de Misión -->
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <h2 class="text-4xl font-bold text-gray-900 mb-4">Nuestra Raíz: Celaya, Gto.</h2>
+                        <p class="text-xl text-gray-500 mb-6">
+                            SnackUp nace en el corazón de Celaya, Guanajuato, con la misión de ofrecer alternativas de snack 100% naturales, deliciosas y funcionales a la comunidad.
+                        </p>
+                        <blockquote class="border-l-4 border-color-accent pl-4 italic text-gray-700">
+                            "Creemos que comer saludable debe ser simple, conveniente y, sobre todo, increíblemente sabroso. Nuestros mixes son hechos con pasión y el compromiso de la calidad que nos caracteriza."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Llamada a la Acción/Contacto -->
+        <section id="contacto" class="py-20 bg-primary/90">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold text-white mb-4">¿Listo para mejorar tu día?</h2>
+                <p class="text-xl text-white/90 mb-8">
+                    Contáctanos para pedidos, información sobre distribuidores locales en Celaya o envíos a otras ciudades.
+                </p>
+                <div class="max-w-xl mx-auto bg-white p-8 rounded-xl card-shadow">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Tu Nombre" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" required>
+                        <input type="email" placeholder="Tu Correo Electrónico" class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" required>
+                        <textarea placeholder="Tu Mensaje o Pedido (ej. 'Quiero 3 Mix Energía')" rows="4" class="w-full p-3 mb-6 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary" required></textarea>
+                        <button type="submit" class="w-full bg-color-accent text-white text-lg font-semibold px-6 py-3 rounded-lg hover:bg-yellow-600 transition duration-300 shadow-md">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                    <p id="messageBox" class="mt-4 text-sm text-green-600 font-semibold hidden">
+                        ¡Mensaje enviado! Nos pondremos en contacto contigo pronto.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-primary">SnackUp</h4>
+                <p class="text-gray-400 text-sm">Nutrición funcional, hecha con amor en Celaya, Gto.</p>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                <p class="text-gray-400 text-sm">
+                    Email: info@snackup.com<br>
+                    Teléfono: (461) 555-SNACK<br>
+                    Ubicación: Celaya, Gto., México
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Enlaces Rápidos</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#productos" class="hover:text-primary transition duration-300">Nuestros Mixes</a></li>
+                    <li><a href="#mision" class="hover:text-primary transition duration-300">Quiénes Somos</a></li>
+                    <li><a href="#contacto" class="hover:text-primary transition duration-300">Punto de Venta</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Síguenos</h4>
+                <div class="flex space-x-4">
+                    <!-- Placeholder para Redes Sociales (Íconos simples) -->
+                    <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                        <!-- Icono de Facebook -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                        <!-- Icono de Instagram -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 pt-6 border-t border-gray-700 text-center text-gray-500 text-xs">
+            &copy; 2025 SnackUp. Todos los derechos reservados. Hecho en Celaya, Gto.
+        </div>
+    </footer>
+
+    <script>
+        // JS simple para manejar el formulario (simulación de envío)
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const messageBox = document.getElementById('messageBox');
+            
+            // Simular un envío asíncrono
+            setTimeout(() => {
+                // Mostrar mensaje de éxito
+                messageBox.classList.remove('hidden');
+                
+                // Limpiar el formulario
+                this.reset();
+
+                // Ocultar mensaje después de 5 segundos
+                setTimeout(() => {
+                    messageBox.classList.add('hidden');
+                }, 5000);
+
+            }, 500);
+        });
+
+        // Simular el scroll suave al hacer clic en enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
